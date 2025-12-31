@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fd{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: black;
+    padding-left: 30px;
+    padding-right: 50px;
+    height: 70px;
+    font-size: larger;
+}
+
+a{
+    color: rgb(23, 109, 138);
+    font-size: large;
+}
